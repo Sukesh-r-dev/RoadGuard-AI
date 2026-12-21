@@ -362,4 +362,4 @@ RoadGuard AI demonstrates how computer vision, object tracking and risk assessme
 
 Our goal is to explore how AI can contribute to safer roads through intelligent monitoring and proactive warning mechanisms.
 
-**Built for safer roads. Powered by AI.**
+
